@@ -8,16 +8,27 @@
     />
     <meta name="theme-color" content="#fff1d5" />
     <title>MIMO — Your little companion</title>
-    <link rel="icon" href="./mimo.svg" />
-    <script type="module" crossorigin src="./assets/index-8hNB56fR.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-bU31jTVK.css">
+    <meta name="description" content="A soft little companion that lives alongside you." />
+    <meta name="apple-mobile-web-app-title" content="MIMO" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <script type="module" crossorigin src="./assets/index-B8fdIiht.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-jvn0gJUU.css">
   </head>
   <body>
     <main id="game">
       <canvas id="world" aria-label="Mimo's world"></canvas>
       <div id="ui"></div>
+      <div id="bubble" aria-hidden="true">
+        <p><b></b><i></i></p>
+        <u></u>
+      </div>
+      <div id="fx" aria-hidden="true"></div>
+      <div id="live" aria-live="polite"></div>
       <div id="toast" role="status"></div>
-      <dialog id="panel"></dialog>
+      <dialog id="panel" aria-labelledby="title"></dialog>
     </main>
   </body>
 </html>
